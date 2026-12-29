@@ -1,1 +1,62 @@
-{"app":"cinema-lens-update","version":1,"items":[]}
+{
+ "app": "cinema-lens-update",
+ "version": 1,
+ "items": [
+  {
+   "type": "lumens",
+   "brand": "Barco",
+   "model": "DP2K-8Sx",
+   "lumens": 6000,
+   "source": "https://assets.barco.com/m/2e575dbba9ed5e/original/DP2K-8Sx-nl-Spec-sheet.pdf",
+   "at": 1798569600000
+  },
+  {
+   "type": "lumens",
+   "brand": "Christie",
+   "model": "CP2208",
+   "lumens": 9000,
+   "source": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
+   "at": 1798569600000
+  },
+  {
+   "type": "lumens",
+   "brand": "Christie",
+   "model": "CP2208-LP",
+   "lumens": 8000,
+   "source": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
+   "at": 1798569600000
+  },
+  {
+   "type": "lumens",
+   "brand": "Christie",
+   "model": "CP2315-RGB",
+   "lumens": 15000,
+   "source": "https://www.christiedigital.com/globalassets/resources/public/christie-cp2315-datasheet.pdf",
+   "at": 1798569600000
+  },
+  {
+   "type": "lumens",
+   "brand": "Christie",
+   "model": "CP2320-RGB",
+   "lumens": 20000,
+   "source": "https://www.christiedigital.com/globalassets/resources/public/christie-cp2320-RGB-datasheet.pdf",
+   "at": 1798569600000
+  },
+  {
+   "type": "lumens",
+   "brand": "Christie",
+   "model": "CP4315-RGB",
+   "lumens": 15000,
+   "source": "https://www.christiedigital.com/globalassets/resources/public/christie-cp4315-rgb-datasheet.pdf",
+   "at": 1798569600000
+  },
+  {
+   "type": "lumens",
+   "brand": "Christie",
+   "model": "CP4320-RGB",
+   "lumens": 20000,
+   "source": "https://www.christiedigital.com/globalassets/resources/public/christie-cp4320-rgb-datasheet.pdf",
+   "at": 1798569600000
+  }
+ ]
+}
