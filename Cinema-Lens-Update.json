@@ -57,6 +57,60 @@
    "lumens": 20000,
    "source": "https://www.christiedigital.com/globalassets/resources/public/christie-cp4320-rgb-datasheet.pdf",
    "at": 1798569600000
+  },
+  {
+   "type": "model",
+   "brand": "Barco",
+   "model": "SP4K-15B",
+   "dci": true,
+   "width_px": 4096,
+   "height_px": 2160,
+   "lumens": 17000,
+   "source": "https://assets.barco.com/m/3e9d4845c7db9bbb/original/SP4K-15B-en-Spec-sheet.pdf#page=2",
+   "lumens_source": "https://assets.barco.com/m/3e9d4845c7db9bbb/original/SP4K-15B-en-Spec-sheet.pdf#page=2",
+   "lenses": [
+    {
+     "code": "B fixed 0.80",
+     "min": 0.8,
+     "max": 0.8
+    },
+    {
+     "code": "B fixed 1.01",
+     "min": 1.01,
+     "max": 1.01
+    },
+    {
+     "code": "B HB R9856506",
+     "min": 1.13,
+     "max": 1.72
+    },
+    {
+     "code": "B HB R9856294",
+     "min": 1.35,
+     "max": 1.86
+    },
+    {
+     "code": "B HB R9856297",
+     "min": 1.46,
+     "max": 2.1
+    },
+    {
+     "code": "B HB R9856300",
+     "min": 1.65,
+     "max": 2.6
+    },
+    {
+     "code": "B HB R9856303",
+     "min": 2,
+     "max": 3.35
+    },
+    {
+     "code": "B HB R9855947",
+     "min": 2.53,
+     "max": 4.98
+    }
+   ],
+   "at": 1798588800000
   }
  ]
 }
